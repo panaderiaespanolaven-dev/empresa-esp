@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Información de Pago | Panadería Española</title>
+
+<style>
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: #b02a2a; /* rojo suave */
+  color: #000000;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #000000;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+h2 {
+  color: #000000;
+  margin-bottom: 14px;
+  font-weight: 600;
+  border-bottom: 2px solid #c9a227;
+  padding-bottom: 6px;
+}
+
+.card {
+  max-width: 650px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.item {
+  background: #ffe066; /* amarillo más fuerte */
+  border: 2px solid #c9a227;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.label {
+  font-weight: 700;
+  color: #000000;
+}
+
+.value {
+  font-size: 15px;
+  word-break: break-all;
+  color: #000000;
+}
+
+button {
+  background: #000000;
+  border: none;
+  padding: 7px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #333333;
+  transform: translateY(-1px);
+}
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: #000000;
+  margin-top: 26px;
+}
+</style>
+
+<script>
+function copy(id) {
+  const text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text);
+  alert("Copiado ✅");
+}
+</script>
+</head>
+
+<body>
+
+<div class="card">
+  <!-- PRESENTACIÓN (con acentos y caracteres especiales) -->
+  <h1>🥖 Panadería Española</h1>
+  <p style="text-align:center; color:#000000;">Información de Pago</p>
+
+  <div class="section">
+    <h2>🏢 Datos de la Empresa</h2>
+
+    <!-- TEXTO COPIABLE SIN ACENTOS -->
+    <div class="item">
+      <div class="row">
+        <span class="value" id="razon">PANADERIA ESPANOLA</span>
+        <button onclick="copy('razon')">Copiar</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="label">RIF:</span>
+      <div class="row">
+        <span class="value">J-07005403-4</span>
+        <span id="rif" style="display:none;">070054034</span>
+        <button onclick="copy('rif')">Copiar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🏦 Cuentas Bancarias</h2>
+
+    <div class="item">
+      <span class="label">Banesco</span>
+      <div class="row">
+        <span class="value" id="banesco">01340445314451020580</span>
+        <button onclick="copy('banesco')">Copiar</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="label">BBVA Provincial</span>
+      <div class="row">
+        <span class="value" id="bbva">01080349710100000065</span>
+        <button onclick="copy('bbva')">Copiar</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="label">Banco de Venezuela</span>
+      <div class="row">
+        <span class="value" id="venezuela">01020369440000026275</span>
+        <button onclick="copy('venezuela')">Copiar</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="label">BNC</span>
+      <div class="row">
+        <span class="value" id="bnc">01910117702100037775</span>
+        <button onclick="copy('bnc')">Copiar</button>
+      </div>
+    </div>
+
+    <div class="item">
+      <span class="label">Banco del Tesoro</span>
+      <div class="row">
+        <span class="value" id="tesoro">01630308993083012438</span>
+        <button onclick="copy('tesoro')">Copiar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Documento digital • Uso informativo
+  </div>
+</div>
+
+</body>
+</html>
